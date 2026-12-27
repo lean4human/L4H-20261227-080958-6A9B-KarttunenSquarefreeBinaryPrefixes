@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-080958-6A9B-KarttunenSquarefreeBinaryPrefixes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1c03467ecf00f65a9e88e2612bd1b8d1e5d82bf9ad1f931d5ed66910d440dd4d",
+      "source": {
+        "revision": "388cca74eaf0f335765b685dc44fc823a163a06c",
+        "path": "README.md",
+        "sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c",
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "OEIS A293430, revision twenty seven, lines five and six, the binary shift test and question of infinitude.",
+        "prior_credit": "Antti Karttunen asked the question in 2017. He and Michael De Vlieger wrote OEIS A293430. Karttunen supplied the extended table and both authors contributed programs."
+      },
+      "reading": {
+        "en": {
+          "statement": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.\n\nAre there infinitely many admissible positive integers? Equivalently, for each integer $B\\ge0$ does there exist an admissible $n>B$?",
+          "title": "Are there infinitely many integers whose nonempty binary prefixes are all squarefree?",
+          "value": "Determine whether squarefreeness can persist through every nonempty binary prefix for integers of arbitrarily large size."
+        },
+        "zh": {
+          "statement": "若一个正整数不被任何素数的平方整除，就称它无平方因子。对正整数 $n$，若对每个整数 $k\\ge0$，只要 $\\lfloor n/2^k\\rfloor>0$，这个商就无平方因子，则称 $n$ 合格。这等于检查 $n$ 的标准二进制表示的所有非空前缀，包括完整的 $n$ 和最高位 $1$。\n\n合格的正整数有无穷多个吗？等价地，对每个整数 $B\\ge0$，是否都存在合格的 $n>B$？",
+          "title": "所有非空二进制前缀都无平方因子的正整数有无穷多个吗？",
+          "value": "判断能否找到任意大的正整数，使其二进制表示的每个非空前缀都无平方因子。"
+        }
+      }
+    }
+  }
 }
