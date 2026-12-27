@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "1c03467ecf00f65a9e88e2612bd1b8d1e5d82bf9ad1f931d5ed66910d440dd4d",
-      "source": {
-        "revision": "388cca74eaf0f335765b685dc44fc823a163a06c",
-        "path": "README.md",
-        "sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c",
-        "authors": [
-          "Antti Karttunen"
-        ],
-        "locator": "OEIS A293430, revision twenty seven, lines five and six, the binary shift test and question of infinitude.",
-        "prior_credit": "Antti Karttunen asked the question in 2017. He and Michael De Vlieger wrote OEIS A293430. Karttunen supplied the extended table and both authors contributed programs."
-      },
       "reading": {
         "en": {
           "statement": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.\n\nAre there infinitely many admissible positive integers? Equivalently, for each integer $B\\ge0$ does there exist an admissible $n>B$?",
@@ -35,7 +23,43 @@
           "title": "所有非空二进制前缀都无平方因子的正整数有无穷多个吗？",
           "value": "判断能否找到任意大的正整数，使其二进制表示的每个非空前缀都无平方因子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The exponent zero tests the full number. The last positive quotient is one, which is squarefree. The test does not extend to the empty prefix.",
+        "correspondence": {
+          "conclusion": "An admissible positive integer exceeds each prescribed natural bound.",
+          "correspondence": "Removing the last k binary digits gives the natural quotient by the corresponding power of two. The guard retains precisely the nonempty prefixes. An infinite set of positive integers is unbounded and conversely.",
+          "definitions": "The bound, the candidate and the number of removed binary digits are natural numbers. The strict lower bound makes the candidate positive. Integer division on natural numbers rounds down.",
+          "hypotheses": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.",
+          "reviewer": "site-review-Qznb5n8BM0iH7wHQboAwMPfyCoY4X4w0r5zEnrOiubQ",
+          "scope": "The exponent zero tests the full number. The last positive quotient is one, which is squarefree. The test does not extend to the empty prefix.",
+          "source_statement": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.\n\nAre there infinitely many admissible positive integers? Equivalently, for each integer $B\\ge0$ does there exist an admissible $n>B$?"
+        },
+        "dependencies": "Natural numbers, powers of two, integer division, order and squarefreeness.",
+        "domains": "The bound, the candidate and the number of removed binary digits are natural numbers. The strict lower bound makes the candidate positive. Integer division on natural numbers rounds down.",
+        "evidence": {
+          "audit_sha256": "762c35378c4dbce4b8421eefb7cfc8997da105502a9e54218b1d8bb5d7825f01",
+          "owner_pull_request": 1,
+          "proposal_sha256": "741592e53169958d9fa3ce07c1c70c253f2b5226cf2ab632b409abc016b83885"
+        },
+        "nonvacuity": "One is admissible. Twenty three gives the chain twenty three, eleven, five, two and one. Nineteen fails at the next quotient, nine.",
+        "preparer": "site-publication-388cca74eaf0f335765b685dc44fc823a163a06c",
+        "reviewer": "site-review-Qznb5n8BM0iH7wHQboAwMPfyCoY4X4w0r5zEnrOiubQ",
+        "source_sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c",
+        "target_digest": "1c03467ecf00f65a9e88e2612bd1b8d1e5d82bf9ad1f931d5ed66910d440dd4d"
+      },
+      "source": {
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "OEIS A293430, revision twenty seven, lines five and six, the binary shift test and question of infinitude.",
+        "path": "README.md",
+        "prior_credit": "Antti Karttunen asked the question in 2017. He and Michael De Vlieger wrote OEIS A293430. Karttunen supplied the extended table and both authors contributed programs.",
+        "revision": "388cca74eaf0f335765b685dc44fc823a163a06c",
+        "sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c"
+      },
+      "state": "ready",
+      "target_digest": "1c03467ecf00f65a9e88e2612bd1b8d1e5d82bf9ad1f931d5ed66910d440dd4d"
     }
   }
 }
