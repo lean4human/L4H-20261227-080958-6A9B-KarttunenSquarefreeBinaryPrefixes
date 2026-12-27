@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is this sequence infinite?",
+      "id": "bound",
+      "lean_fragment": "∀ B : ℕ, ∃ n : ℕ, B < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "floor(n/2), floor(n/4), floor(n/8)",
+      "id": "shift",
+      "lean_fragment": "∀ k : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "..., 1]",
+      "id": "stop",
+      "lean_fragment": "0 < n / 2 ^ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "are squarefree",
+      "id": "test",
+      "lean_fragment": "Squarefree (n / 2 ^ k)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-388cca74eaf0f335765b685dc44fc823a163a06c",
+  "reading": {
+    "en": {
+      "contribution": "Determine whether squarefreeness can persist through every nonempty binary prefix for integers of arbitrarily large size.",
+      "credit": "Antti Karttunen asked the question in 2017. He and Michael De Vlieger wrote OEIS A293430. Karttunen supplied the extended table and both authors contributed programs.",
+      "motivation": "Nineteen is prime but deleting its last binary digit leaves nine. Twenty three survives every deletion. Can every binary length occur?",
+      "statement": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.\n\nAre there infinitely many admissible positive integers? Equivalently, for each integer $B\\ge0$ does there exist an admissible $n>B$?",
+      "title": "Are there infinitely many integers whose nonempty binary prefixes are all squarefree?"
+    },
+    "zh": {
+      "contribution": "判断能否找到任意大的正整数，使其二进制表示的每个非空前缀都无平方因子。",
+      "credit": "Antti Karttunen 于 2017 年提出此问。他和 Michael De Vlieger 合写了 OEIS A293430。Karttunen 提供附表，两人各自贡献了程序。",
+      "motivation": "十九是素数，去掉二进制末位却得到九。二十三逐次去掉末位后始终符合条件。每种二进制长度都能找到这样的例子吗？",
+      "statement": "若一个正整数不被任何素数的平方整除，就称它无平方因子。对正整数 $n$，若对每个整数 $k\\ge0$，只要 $\\lfloor n/2^k\\rfloor>0$，这个商就无平方因子，则称 $n$ 合格。这等于检查 $n$ 的标准二进制表示的所有非空前缀，包括完整的 $n$ 和最高位 $1$。\n\n合格的正整数有无穷多个吗？等价地，对每个整数 $B\\ge0$，是否都存在合格的 $n>B$？",
+      "title": "所有非空二进制前缀都无平方因子的正整数有无穷多个吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-080958-6A9B-KarttunenSquarefreeBinaryPrefixes",
+  "review_scope": {
+    "boundary_cases": "The exponent zero tests the full number. The last positive quotient is one, which is squarefree. The test does not extend to the empty prefix.",
+    "correspondence": {
+      "conclusion": "An admissible positive integer exceeds each prescribed natural bound.",
+      "correspondence": "Removing the last k binary digits gives the natural quotient by the corresponding power of two. The guard retains precisely the nonempty prefixes. An infinite set of positive integers is unbounded and conversely.",
+      "definitions": "The bound, the candidate and the number of removed binary digits are natural numbers. The strict lower bound makes the candidate positive. Integer division on natural numbers rounds down.",
+      "hypotheses": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.",
+      "reviewer": "site-review-Qznb5n8BM0iH7wHQboAwMPfyCoY4X4w0r5zEnrOiubQ",
+      "scope": "The exponent zero tests the full number. The last positive quotient is one, which is squarefree. The test does not extend to the empty prefix.",
+      "source_statement": "A positive integer is squarefree if no prime square divides it. Call $n\\ge1$ admissible if every positive integer of the form $\\lfloor n/2^k\\rfloor$ with $k\\ge0$ an integer is squarefree. This tests all nonempty prefixes of the ordinary binary expansion of $n$, including $n$ itself and the leading $1$.\n\nAre there infinitely many admissible positive integers? Equivalently, for each integer $B\\ge0$ does there exist an admissible $n>B$?"
+    },
+    "dependencies": "Natural numbers, powers of two, integer division, order and squarefreeness.",
+    "domains": "The bound, the candidate and the number of removed binary digits are natural numbers. The strict lower bound makes the candidate positive. Integer division on natural numbers rounds down.",
+    "nonvacuity": "One is admissible. Twenty three gives the chain twenty three, eleven, five, two and one. Nineteen fails at the next quotient, nine.",
+    "preparer": "site-publication-388cca74eaf0f335765b685dc44fc823a163a06c",
+    "reviewer": "site-review-Qznb5n8BM0iH7wHQboAwMPfyCoY4X4w0r5zEnrOiubQ",
+    "source_sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c",
+    "target_digest": "1c03467ecf00f65a9e88e2612bd1b8d1e5d82bf9ad1f931d5ed66910d440dd4d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Antti Karttunen"
+    ],
+    "locator": "OEIS A293430, revision twenty seven, lines five and six, the binary shift test and question of infinitude.",
+    "path": "README.md",
+    "prior_credit": "Antti Karttunen asked the question in 2017. He and Michael De Vlieger wrote OEIS A293430. Karttunen supplied the extended table and both authors contributed programs.",
+    "revision": "388cca74eaf0f335765b685dc44fc823a163a06c",
+    "sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c"
+  },
+  "source_digest": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c",
+  "sources": {
+    "README.md": {
+      "sha256": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Squarefree\n\ndef wishpool_target_prop : Prop :=\n  ∀ B : ℕ, ∃ n : ℕ, B < n ∧\n    ∀ k : ℕ, 0 < n / 2 ^ k → Squarefree (n / 2 ^ k)\n",
+    "state": "preparing",
+    "target_digest": "1c03467ecf00f65a9e88e2612bd1b8d1e5d82bf9ad1f931d5ed66910d440dd4d"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For threshold zero, the integer one passes. Equality with the threshold cannot witness the strict bound.",
+      "clause": "bound",
+      "conclusion": "Unboundedness is equivalent to infinitude for a set of natural numbers.",
+      "definitions": "Arbitrarily large means a natural witness strictly greater than the threshold.",
+      "dependencies": "Only the finite initial intervals of the natural numbers are used to compare infinitude and unboundedness.",
+      "hypotheses": "The witness is positive automatically even for threshold zero.",
+      "nonvacuity": "For threshold four hundred seventy-eight, the printed value four hundred seventy-nine is a verified witness.",
+      "quantifiers": "Every natural threshold is quantified, without a fixed upper limit.",
+      "scope_and_credit": "The unbounded requirement is exactly the question in line six attributed to Karttunen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Shift zero gives the original positive number.",
+      "clause": "shift",
+      "conclusion": "This is the full list of nonempty binary prefixes in descending length.",
+      "definitions": "Natural division by two to the shift power gives the integer part of the quotient.",
+      "dependencies": "The equivalence follows by iterating the quotient identity for integer division by two.",
+      "hypotheses": "Every positive quotient must be checked in the same witness.",
+      "nonvacuity": "For four hundred seventy-nine the positive shifts give the exact sequence in line nine.",
+      "quantifiers": "Every natural shift length applies independently to each witness number.",
+      "scope_and_credit": "Line five begins with the whole integer and specifies repeated successive halving.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness one passes for shift zero and all larger shifts give zero.",
+      "clause": "stop",
+      "conclusion": "Including zero as a tested integer would make the property impossible.",
+      "definitions": "The predicate is only asserted when the natural quotient is greater than zero.",
+      "dependencies": "Ordinary integer division by growing powers of two eventually yields zero.",
+      "hypotheses": "The shift that produces one qualifies and all subsequent zero quotients are ignored.",
+      "nonvacuity": "For the printed worked example, shift eight gives one and shift nine gives zero.",
+      "quantifiers": "The positivity premise is tested for each shift length separately.",
+      "scope_and_credit": "The finite list in line five ends at one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is squarefree, whereas four is rejected already at shift zero.",
+      "clause": "test",
+      "conclusion": "All tested values must pass. A single repeated prime factor excludes an integer.",
+      "definitions": "The Mathlib natural-number predicate is equivalent to absence of a prime square divisor.",
+      "dependencies": "The natural-number squarefree characterization and the pinned product lemma use this same predicate.",
+      "hypotheses": "The test includes the starting value and every nonempty prefix without changing radix.",
+      "nonvacuity": "The quotient one hundred nineteen in the worked example is seven times seventeen.",
+      "quantifiers": "Each positive quotient quantified by the shift clause must itself be squarefree.",
+      "scope_and_credit": "This is the squarefree requirement in line five, including its prime-square interpretation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "741592e53169958d9fa3ce07c1c70c253f2b5226cf2ab632b409abc016b83885",
+  "repository": "lean4human/L4H-20261227-080958-6A9B-KarttunenSquarefreeBinaryPrefixes",
+  "reviewer_operation": "site-review-Qznb5n8BM0iH7wHQboAwMPfyCoY4X4w0r5zEnrOiubQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source asks for infinitely many positive integers with all nonempty binary prefixes squarefree. The arbitrary natural threshold expresses infinitude. The positive quotient condition includes the original integer and leading one while omitting intervening zero values after the final nonempty prefix. This is the same binary property and does not add a monotonicity requirement on level counts.",
+  "source_digest": "86eb2f3e2adbe5b55c93159a23770ac435465125db9cf229daf3269242aacc6c",
+  "target_id": "proposition"
+}
